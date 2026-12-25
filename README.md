@@ -168,6 +168,12 @@ Telemetry, orchestration, and visibility platform for complex AI operations.
 ![Qwen](https://img.shields.io/badge/Qwen-6F42C1?style=flat-square)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
 ![Model Context Protocol](https://img.shields.io/badge/Model_Context_Protocol-MCP-4A90E2?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-6C5CE7?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0B7285?style=flat-square)
+![Vector Memory](https://img.shields.io/badge/Vector_Memory-7950F2?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square)
+![AI Evaluation](https://img.shields.io/badge/AI_Evaluation-2F9E44?style=flat-square)
 
 ### Cloud & Infrastructure
 
@@ -178,6 +184,10 @@ Telemetry, orchestration, and visibility platform for complex AI operations.
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square)
 
 ### Developer Tools
@@ -189,6 +199,13 @@ Telemetry, orchestration, and visibility platform for complex AI operations.
 ![PostHog](https://img.shields.io/badge/PostHog-F54E00?style=flat-square)
 ![Remix IDE](https://img.shields.io/badge/Remix_IDE-000000?style=flat-square)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square)
+
+### Security & Quality
+
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square)
+![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-005B94?style=flat-square)
+![API Security](https://img.shields.io/badge/API_Security-009688?style=flat-square)
+![Automated Testing](https://img.shields.io/badge/Automated_Testing-2F9E44?style=flat-square)
 
 ### Web3
 
