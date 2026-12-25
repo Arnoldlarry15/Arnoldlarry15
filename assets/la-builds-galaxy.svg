@@ -1672,11 +1672,11 @@
     <g>
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite">
       </animateTransform>
-      <ellipse rx="380" ry="120" fill="url(#accretion-disk-1)" opacity="0.6" transform="rotate(-15)" filter="url(#glow-intense)">
-      </ellipse>
-      <ellipse rx="340" ry="140" fill="url(#accretion-disk-2)" opacity="0.8" transform="rotate(25)" filter="url(#glow)">
-      </ellipse>
-      <ellipse rx="260" ry="90" fill="url(#accretion-disk-1)" opacity="0.9" transform="rotate(75)">
+      <ellipse rx="470" ry="116" fill="none" stroke="#7b36ff" stroke-width="58" opacity="0.12" transform="rotate(-13)" filter="url(#glow-intense)"/>
+      <ellipse rx="420" ry="92" fill="none" stroke="#ffbd59" stroke-width="48" opacity="0.82" transform="rotate(-13)" filter="url(#glow-intense)"/>
+      <ellipse rx="355" ry="72" fill="none" stroke="#fff1c2" stroke-width="13" opacity="0.72" transform="rotate(-13)" filter="url(#glow)"/>
+      <ellipse rx="300" ry="58" fill="none" stroke="#f97316" stroke-width="24" opacity="0.62" transform="rotate(-13)"/>
+      <ellipse rx="255" ry="48" fill="none" stroke="#fff9e8" stroke-width="7" opacity="0.72" transform="rotate(-13)"/>
       </ellipse>
     </g>
     <path id="orbit-0" d="M 0,-120 A 300,120 0 1,1 0,120 A 300,120 0 1,1 0,-120" fill="none" stroke="#3b82f6" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="8 8">
@@ -1693,14 +1693,15 @@
     </path>
     <path id="orbit-6" d="M 0,-440 A 1100,440 0 1,1 0,440 A 1100,440 0 1,1 0,-440" fill="none" stroke="#06b6d4" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="8 8">
     </path>
-    <circle r="95" fill="url(#black-hole-edge)" filter="url(#glow)">
-    </circle>
-    <circle r="85" fill="#020108">
-    </circle>
-    <text x="0" y="-8" fill="#ffffff" font-size="42" font-weight="800" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, sans-serif" text-anchor="middle" letter-spacing="6px" filter="url(#glow)">LA</text>
-    <text x="0" y="-8" fill="#ffffff" font-size="42" font-weight="800" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, sans-serif" text-anchor="middle" letter-spacing="6px">LA</text>
-    <text x="0" y="45" fill="#ffffff" font-size="42" font-weight="800" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, sans-serif" text-anchor="middle" letter-spacing="8px" filter="url(#glow)">BUILDS</text>
-    <text x="0" y="45" fill="#ffffff" font-size="42" font-weight="800" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, sans-serif" text-anchor="middle" letter-spacing="8px">BUILDS</text>
+    <ellipse rx="138" ry="48" fill="none" stroke="#fff2c2" stroke-width="13" opacity="0.95" transform="rotate(-13)" filter="url(#glow-intense)"/>
+    <circle r="104" fill="url(#black-hole-edge)" filter="url(#glow-intense)"/>
+    <circle r="82" fill="#000000"/>
+    <circle r="76" fill="#000000" stroke="#100a18" stroke-width="3"/>
+    <path d="M-95,-12 C-58,-92 50,-104 101,-27" fill="none" stroke="#fff2cf" stroke-width="8" opacity="0.55" filter="url(#glow-intense)"/>
+    <text x="0" y="-8" fill="#ffd84d" font-size="42" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="6px" filter="url(#glow)">LA</text>
+    <text x="0" y="-8" fill="#ffd84d" font-size="42" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="6px">LA</text>
+    <text x="0" y="45" fill="#ffd84d" font-size="42" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="8px" filter="url(#glow)">BUILDS</text>
+    <text x="0" y="45" fill="#ffd84d" font-size="42" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="8px">BUILDS</text>
     <g>
       <animateMotion dur="45s" repeatCount="indefinite" begin="-10s">
         <mpath href="#orbit-0" xlink:href="#orbit-0">
@@ -1909,6 +1910,9 @@
       <text x="0" y="75" fill="#ffffff" font-size="22" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, sans-serif" text-anchor="middle" letter-spacing="2px" style="text-shadow:0px 2px 6px rgba(0,0,0,1)">MARYVILLE UNIVERSITY</text>
       <text x="0" y="105" fill="#ffffff" font-size="18" font-weight="400" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, sans-serif" text-anchor="middle" letter-spacing="2px" opacity="0.8" style="text-shadow:0px 2px 6px rgba(0,0,0,1)">COMPUTER SCIENCE &amp; AI</text>
     </g>
+    <g><animateMotion dur="72s" repeatCount="indefinite" begin="-17s"><mpath href="#orbit-1" xlink:href="#orbit-1"/></animateMotion><circle r="56" fill="#fbbf24" opacity="0.22" filter="url(#glow-intense)"/><circle r="39" fill="#120d19" stroke="#ffd84d" stroke-width="4" filter="url(#glow)"/><path d="M0,-25 L7,-7 26,0 7,7 0,25 -7,7 -26,0 -7,-7Z" fill="#ffd84d" filter="url(#glow)"/><text x="0" y="78" fill="#ffd84d" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="1.5" style="paint-order:stroke;stroke:#090510;stroke-width:5px">LA SCHWARZENEGGER</text></g>
+    <g><animateMotion dur="96s" repeatCount="indefinite" begin="-41s"><mpath href="#orbit-3" xlink:href="#orbit-3"/></animateMotion><circle r="56" fill="#67e8f9" opacity="0.2" filter="url(#glow-intense)"/><circle r="39" fill="#08151d" stroke="#67e8f9" stroke-width="4" filter="url(#glow)"/><path d="M-14,0 H14 M0,-14 V14" stroke="#a5f3fc" stroke-width="5"/><circle r="23" fill="none" stroke="#a5f3fc" stroke-width="3"/><text x="0" y="78" fill="#a5f3fc" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="1.5" style="paint-order:stroke;stroke:#090510;stroke-width:5px">COGNITIVE DEBUGGER</text></g>
+    <g><animateMotion dur="118s" repeatCount="indefinite" begin="-73s"><mpath href="#orbit-5" xlink:href="#orbit-5"/></animateMotion><circle r="56" fill="#fb923c" opacity="0.22" filter="url(#glow-intense)"/><circle r="39" fill="#1b100a" stroke="#fb923c" stroke-width="4" filter="url(#glow)"/><path d="M0,-25 L22,18 H-22Z" fill="none" stroke="#fed7aa" stroke-width="4"/><circle cx="0" cy="5" r="5" fill="#fed7aa"/><text x="0" y="78" fill="#fed7aa" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="1.5" style="paint-order:stroke;stroke:#090510;stroke-width:5px">FER-2013 ML</text></g>
     <g>
       <animateMotion dur="190s" repeatCount="indefinite" begin="-35s">
         <mpath href="#orbit-6" xlink:href="#orbit-6">
