@@ -2,61 +2,106 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2400 1400" width="100%" height="100%" style="background-color:#040209;overflow:hidden">
   <defs>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="8" result="coloredBlur">
-      </feGaussianBlur>
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
       <feMerge>
-        <feMergeNode in="coloredBlur">
-        </feMergeNode>
-        <feMergeNode in="SourceGraphic">
-        </feMergeNode>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="glow-intense" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="15" result="coloredBlur">
-      </feGaussianBlur>
+    <filter id="glow-intense" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="16" result="coloredBlur"/>
       <feMerge>
-        <feMergeNode in="coloredBlur">
-        </feMergeNode>
-        <feMergeNode in="SourceGraphic">
-        </feMergeNode>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glow-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24" result="softBlur"/>
+      <feMerge>
+        <feMergeNode in="softBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glow-gold" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="goldBlur"/>
+      <feColorMatrix in="goldBlur" type="matrix" values="1 0 0 0 0.1  0 0.85 0 0 0.05  0 0 0.3 0 0  0 0 0 0.95 0" result="warmBlur"/>
+      <feMerge>
+        <feMergeNode in="warmBlur"/>
+        <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     <radialGradient id="nebula-bg" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#1e0b36" stop-opacity="0.8">
-      </stop>
-      <stop offset="60%" stop-color="#0b081a" stop-opacity="0.5">
-      </stop>
-      <stop offset="100%" stop-color="#040209" stop-opacity="1">
-      </stop>
+      <stop offset="0%" stop-color="#1e0b36" stop-opacity="0.82"/>
+      <stop offset="58%" stop-color="#0b081a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#040209" stop-opacity="1"/>
     </radialGradient>
     <radialGradient id="accretion-disk-1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fff" stop-opacity="1">
-      </stop>
-      <stop offset="20%" stop-color="#f97316" stop-opacity="0.9">
-      </stop>
-      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.4">
-      </stop>
-      <stop offset="100%" stop-color="transparent" stop-opacity="0">
-      </stop>
+      <stop offset="0%" stop-color="#fff8e1" stop-opacity="0.98"/>
+      <stop offset="18%" stop-color="#fbbf24" stop-opacity="0.82"/>
+      <stop offset="36%" stop-color="#ea580c" stop-opacity="0.58"/>
+      <stop offset="62%" stop-color="#7c3aed" stop-opacity="0.28"/>
+      <stop offset="85%" stop-color="#312e81" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#040209" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="accretion-disk-2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fff" stop-opacity="1">
-      </stop>
-      <stop offset="25%" stop-color="#f59e0b" stop-opacity="0.6">
-      </stop>
-      <stop offset="70%" stop-color="#4f46e5" stop-opacity="0.2">
-      </stop>
-      <stop offset="100%" stop-color="transparent" stop-opacity="0">
-      </stop>
+      <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.95"/>
+      <stop offset="22%" stop-color="#f59e0b" stop-opacity="0.62"/>
+      <stop offset="48%" stop-color="#c2410c" stop-opacity="0.34"/>
+      <stop offset="74%" stop-color="#4f46e5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#040209" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="disk-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fed7aa" stop-opacity="0.45"/>
+      <stop offset="35%" stop-color="#f97316" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#6d28d9" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#040209" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="black-hole-edge" cx="50%" cy="50%" r="50%">
-      <stop offset="80%" stop-color="#000" stop-opacity="1">
-      </stop>
-      <stop offset="95%" stop-color="#ea580c" stop-opacity="1">
-      </stop>
-      <stop offset="100%" stop-color="transparent" stop-opacity="0">
-      </stop>
+      <stop offset="0%" stop-color="#000000" stop-opacity="1"/>
+      <stop offset="68%" stop-color="#020106" stop-opacity="1"/>
+      <stop offset="77%" stop-color="#431407" stop-opacity="1"/>
+      <stop offset="84%" stop-color="#ea580c" stop-opacity="0.98"/>
+      <stop offset="89%" stop-color="#fde68a" stop-opacity="0.9"/>
+      <stop offset="94%" stop-color="#f97316" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#040209" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="event-horizon-core" cx="46%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#020106" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#14091e" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="photon-arc-top" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#fb923c" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#fef3c7" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#f59e0b" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="photon-arc-bottom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#ea580c" stop-opacity="0.55"/>
+      <stop offset="52%" stop-color="#fde68a" stop-opacity="0.78"/>
+      <stop offset="80%" stop-color="#f97316" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#040209" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold-text-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff9d6"/>
+      <stop offset="48%" stop-color="#ffd84d"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="disk-streak-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#fb923c" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#fff3c4" stop-opacity="0.88"/>
+      <stop offset="80%" stop-color="#fbbf24" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="disk-streak-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#8b5cf6" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#f97316" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <rect width="100%" height="100%" fill="#040209">
   </rect>
@@ -1669,15 +1714,22 @@
     </circle>
   </g>
   <g transform="translate(1200, 700)">
+    <!-- Ambient gravitational halo -->
+    <ellipse rx="465" ry="165" fill="url(#disk-halo)" opacity="0.68" transform="rotate(-12)" filter="url(#glow-soft)"/>
+    <!-- Slowly rotating layered accretion disks -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite">
-      </animateTransform>
-      <ellipse rx="470" ry="116" fill="none" stroke="#7b36ff" stroke-width="58" opacity="0.12" transform="rotate(-13)" filter="url(#glow-intense)"/>
-      <ellipse rx="420" ry="92" fill="none" stroke="#ffbd59" stroke-width="48" opacity="0.82" transform="rotate(-13)" filter="url(#glow-intense)"/>
-      <ellipse rx="355" ry="72" fill="none" stroke="#fff1c2" stroke-width="13" opacity="0.72" transform="rotate(-13)" filter="url(#glow)"/>
-      <ellipse rx="300" ry="58" fill="none" stroke="#f97316" stroke-width="24" opacity="0.62" transform="rotate(-13)"/>
-      <ellipse rx="255" ry="48" fill="none" stroke="#fff9e8" stroke-width="7" opacity="0.72" transform="rotate(-13)"/>
-      </ellipse>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+      <ellipse rx="410" ry="118" fill="url(#accretion-disk-1)" opacity="0.58" transform="rotate(-12)" filter="url(#glow-intense)"/>
+      <ellipse rx="350" ry="132" fill="url(#accretion-disk-2)" opacity="0.64" transform="rotate(18)" filter="url(#glow)"/>
+      <ellipse rx="280" ry="86" fill="url(#accretion-disk-1)" opacity="0.78" transform="rotate(62)"/>
+      <path d="M -325,18 A 325,74 0 0,1 325,-18" fill="none" stroke="url(#disk-streak-violet)" stroke-width="14" stroke-linecap="round" opacity="0.55" transform="rotate(-12)"/>
+      <path d="M -265,-10 A 265,58 0 0,0 265,10" fill="none" stroke="url(#disk-streak-gold)" stroke-width="8" stroke-linecap="round" opacity="0.62" transform="rotate(-12)" filter="url(#glow)"/>
+    </g>
+    <!-- Counter-drifting inner hot plasma ring -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="36s" repeatCount="indefinite"/>
+      <ellipse rx="235" ry="62" fill="url(#accretion-disk-2)" opacity="0.68" transform="rotate(-12)" filter="url(#glow)"/>
+      <path d="M -215,0 A 215,44 0 0,1 215,0" fill="none" stroke="url(#disk-streak-gold)" stroke-width="5" stroke-linecap="round" opacity="0.72" transform="rotate(-12)"/>
     </g>
     <path id="orbit-0" d="M 0,-120 A 300,120 0 1,1 0,120 A 300,120 0 1,1 0,-120" fill="none" stroke="#3b82f6" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="8 8">
     </path>
@@ -1693,15 +1745,29 @@
     </path>
     <path id="orbit-6" d="M 0,-440 A 1100,440 0 1,1 0,440 A 1100,440 0 1,1 0,-440" fill="none" stroke="#06b6d4" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="8 8">
     </path>
-    <ellipse rx="138" ry="48" fill="none" stroke="#fff2c2" stroke-width="13" opacity="0.95" transform="rotate(-13)" filter="url(#glow-intense)"/>
-    <circle r="104" fill="url(#black-hole-edge)" filter="url(#glow-intense)"/>
-    <circle r="82" fill="#000000"/>
-    <circle r="76" fill="#000000" stroke="#100a18" stroke-width="3"/>
-    <path d="M-95,-12 C-58,-92 50,-104 101,-27" fill="none" stroke="#fff2cf" stroke-width="8" opacity="0.55" filter="url(#glow-intense)"/>
-    <text x="0" y="-8" fill="#ffd84d" font-size="42" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="6px" filter="url(#glow)">LA</text>
-    <text x="0" y="-8" fill="#ffd84d" font-size="42" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="6px">LA</text>
-    <text x="0" y="45" fill="#ffd84d" font-size="42" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="8px" filter="url(#glow)">BUILDS</text>
-    <text x="0" y="45" fill="#ffd84d" font-size="42" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="8px">BUILDS</text>
+    <path id="orbit-7" d="M 0,-195 A 495,195 0 1,1 0,195 A 495,195 0 1,1 0,-195" fill="none" stroke="#fbbf24" stroke-opacity="0.24" stroke-width="1.8" stroke-dasharray="7 9"/>
+    <path id="orbit-8" d="M 0,-295 A 755,295 0 1,1 0,295 A 755,295 0 1,1 0,-295" fill="none" stroke="#2dd4bf" stroke-opacity="0.24" stroke-width="1.8" stroke-dasharray="7 9"/>
+    <path id="orbit-9" d="M 0,-410 A 1030,410 0 1,1 0,410 A 1030,410 0 1,1 0,-410" fill="none" stroke="#f472b6" stroke-opacity="0.24" stroke-width="1.8" stroke-dasharray="7 9"/>
+    <!-- Tilted relativistic accretion belt behind event horizon -->
+    <g transform="rotate(-12)">
+      <path d="M -185,4 A 185,42 0 0,1 185,4" fill="none" stroke="url(#disk-streak-gold)" stroke-width="10" stroke-linecap="round" opacity="0.62" filter="url(#glow)"/>
+    </g>
+    <!-- Gravitationally lensed photon arcs -->
+    <path d="M -100,-8 C -72,-102 68,-106 102,-14" fill="none" stroke="url(#photon-arc-top)" stroke-width="6.5" stroke-linecap="round" opacity="0.88" filter="url(#glow-intense)"/>
+    <path d="M -94,20 C -58,98 62,100 96,16" fill="none" stroke="url(#photon-arc-bottom)" stroke-width="4.5" stroke-linecap="round" opacity="0.72" filter="url(#glow)"/>
+    <!-- Event horizon and bright photon rim -->
+    <circle r="110" fill="url(#black-hole-edge)" filter="url(#glow-intense)"/>
+    <circle r="85" fill="url(#event-horizon-core)"/>
+    <circle r="82" fill="none" stroke="#fde68a" stroke-opacity="0.22" stroke-width="1.5"/>
+    <!-- Subtle foreground accretion dust crescent -->
+    <g transform="rotate(-12)">
+      <path d="M -148,18 C -74,56 76,56 150,14" fill="none" stroke="url(#disk-streak-gold)" stroke-width="4.5" stroke-linecap="round" opacity="0.46" filter="url(#glow)"/>
+    </g>
+    <!-- Luminous yellow/gold LA BUILDS title -->
+    <text x="0" y="-10" fill="#ffd84d" font-size="38" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="5px" opacity="0.82" filter="url(#glow-gold)">LA</text>
+    <text x="0" y="-10" fill="url(#gold-text-grad)" font-size="38" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="5px">LA</text>
+    <text x="0" y="34" fill="#ffd84d" font-size="31" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="4.5px" opacity="0.82" filter="url(#glow-gold)">BUILDS</text>
+    <text x="0" y="34" fill="url(#gold-text-grad)" font-size="31" font-weight="900" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="4.5px">BUILDS</text>
     <g>
       <animateMotion dur="45s" repeatCount="indefinite" begin="-10s">
         <mpath href="#orbit-0" xlink:href="#orbit-0">
@@ -1910,9 +1976,47 @@
       <text x="0" y="75" fill="#ffffff" font-size="22" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, sans-serif" text-anchor="middle" letter-spacing="2px" style="text-shadow:0px 2px 6px rgba(0,0,0,1)">MARYVILLE UNIVERSITY</text>
       <text x="0" y="105" fill="#ffffff" font-size="18" font-weight="400" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Roboto, sans-serif" text-anchor="middle" letter-spacing="2px" opacity="0.8" style="text-shadow:0px 2px 6px rgba(0,0,0,1)">COMPUTER SCIENCE &amp; AI</text>
     </g>
-    <g><animateMotion dur="72s" repeatCount="indefinite" begin="-17s"><mpath href="#orbit-1" xlink:href="#orbit-1"/></animateMotion><circle r="56" fill="#fbbf24" opacity="0.22" filter="url(#glow-intense)"/><circle r="39" fill="#120d19" stroke="#ffd84d" stroke-width="4" filter="url(#glow)"/><path d="M0,-25 L7,-7 26,0 7,7 0,25 -7,7 -26,0 -7,-7Z" fill="#ffd84d" filter="url(#glow)"/><text x="0" y="78" fill="#ffd84d" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="1.5" style="paint-order:stroke;stroke:#090510;stroke-width:5px">LA SCHWARZENEGGER</text></g>
-    <g><animateMotion dur="96s" repeatCount="indefinite" begin="-41s"><mpath href="#orbit-3" xlink:href="#orbit-3"/></animateMotion><circle r="56" fill="#67e8f9" opacity="0.2" filter="url(#glow-intense)"/><circle r="39" fill="#08151d" stroke="#67e8f9" stroke-width="4" filter="url(#glow)"/><path d="M-14,0 H14 M0,-14 V14" stroke="#a5f3fc" stroke-width="5"/><circle r="23" fill="none" stroke="#a5f3fc" stroke-width="3"/><text x="0" y="78" fill="#a5f3fc" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="1.5" style="paint-order:stroke;stroke:#090510;stroke-width:5px">COGNITIVE DEBUGGER</text></g>
-    <g><animateMotion dur="118s" repeatCount="indefinite" begin="-73s"><mpath href="#orbit-5" xlink:href="#orbit-5"/></animateMotion><circle r="56" fill="#fb923c" opacity="0.22" filter="url(#glow-intense)"/><circle r="39" fill="#1b100a" stroke="#fb923c" stroke-width="4" filter="url(#glow)"/><path d="M0,-25 L22,18 H-22Z" fill="none" stroke="#fed7aa" stroke-width="4"/><circle cx="0" cy="5" r="5" fill="#fed7aa"/><text x="0" y="78" fill="#fed7aa" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="1.5" style="paint-order:stroke;stroke:#090510;stroke-width:5px">FER-2013 ML</text></g>
+    <g>
+      <animateMotion dur="75s" repeatCount="indefinite" begin="0s">
+        <mpath href="#orbit-7" xlink:href="#orbit-7"/>
+      </animateMotion>
+      <circle r="46" fill="#fbbf24" opacity="0.28" filter="url(#glow-intense)"/>
+      <circle r="38" fill="#120c14" stroke="#fbbf24" stroke-width="3" filter="url(#glow)"/>
+      <g transform="translate(-16, -16)">
+        <circle cx="16" cy="16" r="11" fill="none" stroke="#fde68a" stroke-opacity="0.45" stroke-width="1.5"/>
+        <path d="M16,2 L19.5,12.5 30,16 19.5,19.5 16,30 12.5,19.5 2,16 12.5,12.5 Z" fill="#ffd84d" stroke="#fff7d6" stroke-width="0.6"/>
+      </g>
+      <text x="0" y="75" fill="#fef3c7" font-size="22" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="2px" style="paint-order:stroke;stroke:#040209;stroke-width:5px;stroke-linejoin:round">LA SCHWARZENEGGER</text>
+    </g>
+    <g>
+      <animateMotion dur="118s" repeatCount="indefinite" begin="-59s">
+        <mpath href="#orbit-8" xlink:href="#orbit-8"/>
+      </animateMotion>
+      <circle r="46" fill="#2dd4bf" opacity="0.26" filter="url(#glow-intense)"/>
+      <circle r="38" fill="#071316" stroke="#2dd4bf" stroke-width="3" filter="url(#glow)"/>
+      <g transform="translate(-16, -16)">
+        <circle cx="16" cy="16" r="9.5" fill="none" stroke="#5eead4" stroke-width="2.2"/>
+        <circle cx="16" cy="16" r="2.8" fill="#99f6e4"/>
+        <path d="M16,2.5 V7 M16,25 V29.5 M2.5,16 H7 M25,16 H29.5" stroke="#5eead4" stroke-width="2.2" stroke-linecap="round"/>
+      </g>
+      <text x="0" y="75" fill="#ccfbf1" font-size="22" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="2px" style="paint-order:stroke;stroke:#040209;stroke-width:5px;stroke-linejoin:round">THE COGNITIVE DEBUGGER</text>
+    </g>
+    <g>
+      <animateMotion dur="175s" repeatCount="indefinite" begin="-135s">
+        <mpath href="#orbit-9" xlink:href="#orbit-9"/>
+      </animateMotion>
+      <circle r="46" fill="#f472b6" opacity="0.26" filter="url(#glow-intense)"/>
+      <circle r="38" fill="#170a14" stroke="#f472b6" stroke-width="3" filter="url(#glow)"/>
+      <g transform="translate(-16, -16)">
+        <path d="M16,5 L7,19 M16,5 L25,19 M7,19 L16,27 M25,19 L16,27 M7,19 H25" fill="none" stroke="#f9a8d4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+        <circle cx="16" cy="5" r="2.8" fill="#fbcfe8"/>
+        <circle cx="7" cy="19" r="2.8" fill="#f472b6"/>
+        <circle cx="25" cy="19" r="2.8" fill="#f472b6"/>
+        <circle cx="16" cy="27" r="2.8" fill="#fbcfe8"/>
+        <circle cx="16" cy="16.5" r="2.2" fill="#ffffff"/>
+      </g>
+      <text x="0" y="75" fill="#fce7f3" font-size="22" font-weight="600" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle" letter-spacing="2px" style="paint-order:stroke;stroke:#040209;stroke-width:5px;stroke-linejoin:round">FER-2013 ML</text>
+    </g>
     <g>
       <animateMotion dur="190s" repeatCount="indefinite" begin="-35s">
         <mpath href="#orbit-6" xlink:href="#orbit-6">
