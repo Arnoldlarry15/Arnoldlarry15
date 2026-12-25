@@ -309,11 +309,7 @@ Telemetry, orchestration, and visibility platform for complex AI operations.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arnoldlarry15&theme=tokyo-night" alt="GitHub Activity Graph"/>
-
-<br/>
-
-<img src="https://ghchart.rshah.org/ffd84d/Arnoldlarry15" alt="Arnoldlarry15 Contribution Calendar"/>
+<img src="./assets/activity-graph.svg" width="100%" alt="LA BUILDS // DEVELOPMENT ACTIVITY — Weekly GitHub contributions for Arnoldlarry15"/>
 
 </div>
 
