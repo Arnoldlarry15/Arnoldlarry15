@@ -269,6 +269,7 @@ Human-AI Collaboration
 >
 > Build technology that matters.
 
+# Build the Impossible
 ---
 
 # CONNECT
@@ -276,11 +277,14 @@ Human-AI Collaboration
 GitHub:
 https://github.com/Arnoldlarry15
 
+GitHub Pages:
+https://Arnoldlarry15.github.io
+
 LinkedIn:
 https://linkedin.com/in/larry-arnold
 
 Email:
-founder@labuilds.xyz
+la@labuilds.xyz
 
 ---
 
